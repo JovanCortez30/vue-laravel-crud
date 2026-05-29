@@ -1,0 +1,4 @@
+{
+  "/api/cruds": "/cruds",
+  "/api/cruds/:id": "/cruds/:id"
+}
